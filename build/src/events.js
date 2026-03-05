@@ -1,6 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.change = exports.resolve = exports.acknowledge = exports.trigger = exports.event = void 0;
+exports.change = exports.resolve = exports.acknowledge = exports.trigger = void 0;
+exports.event = event;
 const common_1 = require("./common");
 function event(eventParameters) {
     const { server = 'events.pagerduty.com', type = 'event', data, ...config } = eventParameters;
@@ -14,7 +15,6 @@ function event(eventParameters) {
         ...config,
     });
 }
-exports.event = event;
 const shorthand = (action) => (eventParameters) => {
     const typeField = 'event_action';
     return event({

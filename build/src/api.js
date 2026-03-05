@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.api = void 0;
+exports.api = api;
 const common_1 = require("./common");
 function api(apiParameters) {
     var _a;
@@ -33,7 +33,6 @@ function api(apiParameters) {
     }
     return apiRequest(url !== null && url !== void 0 ? url : `https://${server}/${endpoint.replace(/^\/+/, '')}`, config);
 }
-exports.api = api;
 function apiRequest(url, options) {
     return (0, common_1.request)(url, options).then((response) => {
         const apiResponse = response;
