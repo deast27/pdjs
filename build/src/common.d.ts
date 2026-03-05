@@ -1,4 +1,4 @@
-declare type QueryParameter = Record<string, string | Array<string>>;
+type QueryParameter = Record<string, string | Array<string>>;
 export interface RequestOptions extends RequestInit {
     queryParameters?: QueryParameter;
     retryCount?: number;
