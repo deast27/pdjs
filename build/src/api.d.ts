@@ -12,7 +12,7 @@ export interface PartialCall {
     delete: ShorthandCall;
     all: ShorthandCall;
 }
-export declare type APIParameters = RequestOptions & {
+export type APIParameters = RequestOptions & {
     endpoint?: string;
     url?: string;
     data?: object;
@@ -25,7 +25,7 @@ export declare type APIParameters = RequestOptions & {
 } | {
     url: string;
 });
-export declare type APIPromise = Promise<APIResponse>;
+export type APIPromise = Promise<APIResponse>;
 export interface APIResponse extends Response {
     data: any;
     resource: any;

@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.request = void 0;
+exports.request = request;
 /* LEGACY-BROWSER-SUPPORT-START */
 const cross_fetch_1 = require("cross-fetch");
 const browser_or_node_1 = require("browser-or-node");
@@ -22,7 +22,6 @@ function request(url, options = {}) {
         }),
     });
 }
-exports.request = request;
 function fetch_retry(url, retries, options) {
     return new Promise((resolve, reject) => {
         (0, cross_fetch_1.default)(url, options)
