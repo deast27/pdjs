@@ -1,11 +1,11 @@
 import { RequestOptions } from './common';
-export declare type Action = 'trigger' | 'acknowledge' | 'resolve';
-export declare type EventPromise = Promise<EventResponse>;
+export type Action = 'trigger' | 'acknowledge' | 'resolve';
+export type EventPromise = Promise<EventResponse>;
 export interface EventResponse extends Response {
     data: any;
     response: Response;
 }
-export declare type Severity = 'critical' | 'error' | 'warning' | 'info';
+export type Severity = 'critical' | 'error' | 'warning' | 'info';
 export interface Image {
     src: string;
     href?: string;

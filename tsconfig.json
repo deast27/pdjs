@@ -4,7 +4,8 @@
     "lib": ["DOM"],
     "rootDir": ".",
     "outDir": "build",
-    "sourceMap": true
+    "sourceMap": true,
+    "skipLibCheck": true
   },
   "include": ["src/**/*.ts", "test/**/*.ts"]
 }
